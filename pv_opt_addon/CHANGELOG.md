@@ -1,3 +1,8 @@
+## 1.0.11
+
+Update Pv_opt to 5.1.13:
+- Fix error in consumption curtailment introduced in 5.1.12 by reading an extra day, to prevent curtailment of 2 weeks rather than nearest week. 
+
 ## 1.0.10
 
 - ha_interface.py - Prevent Pv_opt crash when trying to create entities that have timestamps or other unexpected types (stevebuk1/pv_opt_app/issues/57). 
