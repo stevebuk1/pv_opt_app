@@ -1,9 +1,13 @@
+## 1.0.12-Beta-2
+
+Update Pv_opt to 5.1.14-Beta-2:
+- Bugfix for time offsets when using power sensors for consumption data (https://github.com/stevebuk1/pv_opt_app/issues/63)
+
 ## 1.0.12-Beta-1
 
 Update Pv_opt to 5.1.14-Beta-1:
 - handle dropouts to zero in consumption data (no issue raised)
 - Fix optimiser frequency changes in App version (https://github.com/stevebuk1/pv_opt_app/issues/32)
-
 
 ## 1.0.11
 

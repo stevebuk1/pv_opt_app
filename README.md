@@ -1,5 +1,5 @@
 # PV Opt App: Home Assistant Solar/Battery Optimiser 
-App (AddOn) v1.0.11, utilising Pv_opt v5.1.13. 
+App (AddOn) v1.0.12-Beta-2, utilising Pv_opt v5.1.14-Beta-2. 
 
 <h2>Introduction</h2>
 
