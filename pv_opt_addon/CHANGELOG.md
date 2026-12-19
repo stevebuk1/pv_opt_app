@@ -1,8 +1,12 @@
+## 1.0.12-Beta-4
+
+Update Pv_opt to 5.1.14-Beta-4:
+- Introduce an Eco7 start time setting within config.yaml. (https://github.com/stevebuk1/pv_opt/issues/497)
+
 ## 1.0.12-Beta-3
 
 Update Pv_opt to 5.1.14-Beta-3:
 - Update to maintain compatibility with most recent release of the Octopus Energy Integration. This now reports Event IDs as strings and not integers for Octopus Energy Power Down Sessions (used to be Savings Sessions). (https://github.com/stevebuk1/pv_opt/issues/496)
-
 
 ## 1.0.12-Beta-2
 
