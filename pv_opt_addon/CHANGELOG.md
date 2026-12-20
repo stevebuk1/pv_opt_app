@@ -1,3 +1,13 @@
+## 1.0.12
+
+Update Pv_opt to 5.1.14:
+- Introduce an Eco7 start time setting within config.yaml. (https://github.com/stevebuk1/pv_opt/issues/497)
+- Update to maintain compatibility with most recent release of the Octopus Energy Integration. This now reports Event IDs as strings and not integers for Octopus Energy Power Down Sessions (used to be Savings Sessions). (https://github.com/stevebuk1/pv_opt/issues/496)
+- Bugfix for time offsets when using power sensors for consumption data (https://github.com/stevebuk1/pv_opt_app/issues/63)
+- Handle dropouts to zero in consumption data (no issue raised)
+- Fix optimiser frequency changes in App version (https://github.com/stevebuk1/pv_opt_app/issues/32)
+
+
 ## 1.0.11
 
 Update Pv_opt to 5.1.13:
